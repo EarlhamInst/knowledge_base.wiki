@@ -1,8 +1,8 @@
 Index?
 
-* Induction
+* [Induction](https://github.com/TGAC/knowledge_base/wiki/Induction-(home))
 * ML
-* Link to category 1 of KB
-* Link to category 2 of KB
-* Link to category 3 of KB
+* Link to category
+* Link to category
+* Link to category
 
