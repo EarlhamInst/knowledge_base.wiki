@@ -11,4 +11,9 @@
 * Link to category
 * Link to category
 * Link to category
-* [mv command](https://github.com/TGAC/knowledge_base/wiki/mv-command-%E2%80%90-ACL-issue)
+* Transfers
+    * Local (mounting HPC storage)
+    * Small (ood)
+    * Medium (nbi drop off)
+    * Large (globus)
+    * [mv command](https://github.com/TGAC/knowledge_base/wiki/mv-command-%E2%80%90-ACL-issue)
