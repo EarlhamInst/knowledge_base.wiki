@@ -8,12 +8,13 @@
     7. [Data management](https://github.com/TGAC/knowledge_base/wiki/7.-Data-management)
     8. [Mounting HPC Storage](https://github.com/TGAC/knowledge_base/wiki/8.-Mounting-HPC-Storage)
 * ML
-* Link to category
-* Link to category
-* Link to category
+* 
+* Tools
+* Worked examples
+* Software installations
 * Transfers
     * Local (mounting HPC storage)
-    * Small (ood)
-    * Medium (nbi drop off)
-    * Large (globus)
+    * Remote - <1gb (ood)
+    * Remote - <50gb (nbi drop off)
+    * Remote - No limit (globus)
     * [mv command](https://github.com/TGAC/knowledge_base/wiki/mv-command-%E2%80%90-ACL-issue)
