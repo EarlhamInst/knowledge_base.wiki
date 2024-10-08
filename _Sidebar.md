@@ -11,7 +11,14 @@
 * 
 * Tools
 * Worked examples
+    * job arrays
+    * dependencies
+    * lmod/environments
 * Software installations
+    * where to install
+    * singularity
+    * conda/mamba/bio-conda
+    * Complex cases (GPU, etc)
 * Transfers
     * Local (mounting HPC storage)
     * Remote - <1gb (ood)
