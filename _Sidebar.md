@@ -16,8 +16,8 @@
     * lmod/environments
 * Software installations
     * where to install
-    * singularity
-    * conda/mamba/bio-conda
+    * [singularity](https://github.com/TGAC/knowledge_base/wiki/Singularity-installations)
+    * [conda/mamba/bio-conda](https://github.com/TGAC/knowledge_base/wiki/Mamba)
     * Complex cases (GPU, etc)
 * Transfers
     * Local (mounting HPC storage)
