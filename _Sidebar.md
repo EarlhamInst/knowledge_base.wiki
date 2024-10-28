@@ -14,7 +14,7 @@
     * job arrays
     * dependencies
     * lmod/environments
-* [Software installations](https://github.com/TGAC/knowledge_base/wiki/Software-installations)
+* Software installations
     * where to install
     * singularity
     * conda/mamba/bio-conda
