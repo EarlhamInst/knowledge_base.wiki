@@ -8,7 +8,8 @@
     7. [Data management](https://github.com/TGAC/knowledge_base/wiki/7.-Data-management)
     8. [Mounting HPC Storage](https://github.com/TGAC/knowledge_base/wiki/8.-Mounting-HPC-Storage)
 * ML
-* 
+* HPC Best practice
+    * [Job Arrays - RC documentation](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/5177538/Job+Arrays)
 * Tools
 * Worked examples
     * job arrays
