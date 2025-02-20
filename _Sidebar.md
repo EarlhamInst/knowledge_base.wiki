@@ -20,6 +20,7 @@
     * [singularity](https://github.com/TGAC/knowledge_base/wiki/Singularity-installations)
     * [conda/mamba/bio-conda](https://github.com/TGAC/knowledge_base/wiki/Mamba)
     * Complex cases (GPU, etc)
+    * [RC: A Comprehensive Guide to Installing Software on the HPC](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/345276419/A+Comprehensive+Guide+to+Installing+Software+on+the+HPC)
 * Transfers
     * Local (mounting HPC storage)
     * Remote - <1gb (ood)
