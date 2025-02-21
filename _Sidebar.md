@@ -10,6 +10,7 @@
 * ML
 * HPC Best practice
     * [Job Arrays - RC documentation](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/5177538/Job+Arrays)
+    * [Customising your bash profile for ease and efficiency](https://github.com/TGAC/knowledge_base/wiki/Customising-your-bash-profile-for-ease-and-efficiency)
 * Tools
 * Worked examples
     * job arrays
