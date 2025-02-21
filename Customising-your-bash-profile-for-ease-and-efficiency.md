@@ -1,5 +1,3 @@
-## Setting up your `~/.bash_profile`
-
 A customised bash profile can help make your personal experience of using the HPC easier and more efficient.
 
 It is controlled by a hidden file in your home directory named `~/.bash_profile`. The `.` at the beginning of the filename makes it invisible to a normal `ls`, but `ls -al` will show you all invisible files in a directory. `~/.bash_profile` is automatically loaded when you log into the HPC and any preferences you set within it are applied to your shell environment.
@@ -11,6 +9,8 @@ alias myproject='cd /ei/projects/pathtoyourprojectarea/'
 ```
 
 Then you only have to type `myproject` to navigate to that directory.
+
+### Setting up your `~/.bash_profile` file
 
 If you don't already have a `~/.bash_profile` file, you can create one with `nano ~/.bash_profile`. Here's a basic starter template you might want to use:
 
