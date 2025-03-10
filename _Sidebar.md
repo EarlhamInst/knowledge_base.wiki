@@ -13,7 +13,7 @@
     * [Customising your bash profile for ease and efficiency](https://github.com/TGAC/knowledge_base/wiki/Customising-your-bash-profile-for-ease-and-efficiency)
 * Tools
 * Worked examples
-    * job arrays (https://github.com/TGAC/knowledge_base/wiki/ARRAYS-%E2%80%90-managing-lots-of-jobs-simply-and-efficiently)
+    * [Job Arrays](https://github.com/TGAC/knowledge_base/wiki/ARRAYS-%E2%80%90-managing-lots-of-jobs-simply-and-efficiently)
     * dependencies
     * lmod/environments
 * Software installations
