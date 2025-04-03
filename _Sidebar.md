@@ -16,7 +16,8 @@
     * [Job Arrays](https://github.com/TGAC/knowledge_base/wiki/ARRAYS-%E2%80%90-managing-lots-of-jobs-simply-and-efficiently)
     * dependencies
     * lmod/environments
-* Software installations
+* [Software installations](https://github.com/TGAC/knowledge_base/wiki/Software-installations)
+    * [Software Setup - Using a Singularity Definition File](https://github.com/TGAC/knowledge_base/wiki/Software-Setup-‐-Using-a-Singularity-Definition-File)
     * [RC: A Comprehensive Guide to Installing Software on the HPC](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/345276419/A+Comprehensive+Guide+to+Installing+Software+on+the+HPC)
     * [conda/mamba/bio-conda](https://github.com/TGAC/knowledge_base/wiki/Mamba)
 * Transfers
