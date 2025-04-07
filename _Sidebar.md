@@ -20,6 +20,8 @@
     * [Software Setup - Using a Singularity Definition File](https://github.com/TGAC/knowledge_base/wiki/Software-Setup-‐-Using-a-Singularity-Definition-File)
     * [RC: A Comprehensive Guide to Installing Software on the HPC](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/345276419/A+Comprehensive+Guide+to+Installing+Software+on+the+HPC)
     * [conda/mamba/bio-conda](https://github.com/TGAC/knowledge_base/wiki/Mamba)
+* [Workflow management system](https://github.com/TGAC/knowledge_base/wiki/Workflow-management-system)
+    * [Running-Snakemake-with-SLURM-(using-profile)](https://github.com/TGAC/knowledge_base/wiki/Running-Snakemake-with-SLURM-(using-profile))
 * Transfers
     * Local (mounting HPC storage)
     * Remote - <1gb (ood)
