@@ -1,0 +1,1 @@
+1. [Running-Snakemake-with-SLURM-(using-profile)](https://github.com/TGAC/knowledge_base/wiki/Running-Snakemake-with-SLURM-(using-profile))
