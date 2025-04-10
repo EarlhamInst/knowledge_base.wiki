@@ -37,6 +37,11 @@ A few additional considerations are:
   [here](#have-i-set-the-flagsinput-options-that-enable-the-gpu-mode-in-this-program), [here](#have-i-checked-that-i-am-using-singularity-exec---nv), and
   [here](#do-i-have-the-environment-eg-cudahardware-needed-for-the-gpu-program))
 
+You can also check out two pages from Research Computing about running jobs on GPUs
+  - Testing GPU software using singularity ([link](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/5177604/11.+Utilising+GPU+hardware))
+  - Example GPU jobs ([link](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/5179026/Using+GPU+Resources))
+
+
 ## How do I write a program from scratch that can run on EI's GPUs?
 
 We do not cover how to write a GPU-enabled program from scratch using a programming language like C or Python here.
