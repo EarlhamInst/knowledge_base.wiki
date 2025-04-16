@@ -20,15 +20,15 @@ Specifying an array job involves simply adding a "--array=" line to your SLURM h
 ## 2. Setting array length
 The "--array=" SLURM header indicates the number of jobs you will be running in parallel. Do note that SLURM will accept 0-base and 1-base intervals (1-10 would submit 10 jobs, 0-10 would submit 11), so be aware! It may be easiest to simply use 1-X. For example, to run 35 jobs:   
 
-`#SLURM --array=1-35`
+`#SBATCH --array=1-35`
 
 You can also specify non-consecutive jobs, for example given a list of 10 jobs, the following will run the 1st, 3rd, 4th, 5th and 10th jobs in that list: 
 
-`#SLURM --array=1,3-5,10`
+`#SBATCH --array=1,3-5,10`
 
 Similarly you can tell SLURM to schedule only a certain number at a time. This is useful if your tasks are spawning large intermediate data files and you need to manage your project space, or you want to queue jobs beyond the submission limit etc. The following will submit 200 jobs, but with a maximum of 5 running concurrently, with SLURM handling all the scheduling for you:
 
-`#SLURM --array=1-200%5`
+`#SBATCH --array=1-200%5`
 
 ## 3. Array monitoring 
 Whilst an array is running, SLURM provides a "JOB-ARRAY-ID_ARRAY-TASK-ID" ID structure for the whole array. You can think of it as a "parent ID - offspring IDs". For our array with 100 jobs, an squeue might look like this:
