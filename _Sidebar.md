@@ -7,15 +7,17 @@
     6. [External access for the HPC](https://github.com/TGAC/knowledge_base/wiki/6.-External-access-for-the-HPC)
     7. [Data management](https://github.com/TGAC/knowledge_base/wiki/7.-Data-management)
     8. [Mounting HPC Storage](https://github.com/TGAC/knowledge_base/wiki/8.-Mounting-HPC-Storage)
+    9. [Computing support at EI](https://intranet.nbi.ac.uk/cms/7316)
 * ML
 * HPC Best practice
     * [Job Arrays - RC documentation](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/5177538/Job+Arrays)
     * [Customising your bash profile for ease and efficiency](https://github.com/TGAC/knowledge_base/wiki/Customising-your-bash-profile-for-ease-and-efficiency)
 * Tools
+    * [Loading software - lmod](https://lmod.readthedocs.io/en/latest/010_user.html)
+    * [Introduction to Git (Software Carpentry)](https://swcarpentry.github.io/git-novice/)
 * Worked examples
     * [Job Arrays](https://github.com/TGAC/knowledge_base/wiki/ARRAYS-%E2%80%90-managing-lots-of-jobs-simply-and-efficiently)
     * dependencies
-    * lmod/environments
 * [Software installations](https://github.com/TGAC/knowledge_base/wiki/Software-installations)
     * [Software Setup - Using a Singularity Definition File](https://github.com/TGAC/knowledge_base/wiki/Software-Setup-‐-Using-a-Singularity-Definition-File)
     * [RC: A Comprehensive Guide to Installing Software on the HPC](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/345276419/A+Comprehensive+Guide+to+Installing+Software+on+the+HPC)
