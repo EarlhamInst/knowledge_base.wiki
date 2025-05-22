@@ -26,7 +26,7 @@
     * [Running-Snakemake-with-SLURM-(using-profile)](https://github.com/TGAC/knowledge_base/wiki/Running-Snakemake-with-SLURM-(using-profile))
 * Transfers
     * Local (mounting HPC storage)
-    * Remote - <1gb (ood)
+    * Remote - <1gb (oood)
     * Remote - <50gb (nbi drop off)
     * Remote - No limit (globus)
     * [mv command](https://github.com/TGAC/knowledge_base/wiki/mv-command-%E2%80%90-ACL-issue)
