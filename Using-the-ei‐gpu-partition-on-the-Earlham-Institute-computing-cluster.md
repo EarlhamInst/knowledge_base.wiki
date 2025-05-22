@@ -93,7 +93,7 @@ resources i.e. only request an adequate number of GPUs/CPUs/memory.
 Let's quickly look at what nodes are available.
 Running the command `sinfo`, you can see four nodes t1024n1,...,t1024n4 in the ei-gpu partition.
 Examining a node in detail e.g. using `scontrol show node t1024n1`, you can see that there is
-a total of 4 GPUs, 56 CPUs, and 1024 MB of memory in this node.
+a total of 4 GPUs, 56 CPUs, and 1024 GB of memory in this node.
 You can also see what resources are being used by others right now, so that you can plan
 your job parameters.
 
