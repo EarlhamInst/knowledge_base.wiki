@@ -17,6 +17,7 @@
     * [Introduction to Git (Software Carpentry)](https://swcarpentry.github.io/git-novice/)
 * Worked examples
     * [Job Arrays](https://github.com/TGAC/knowledge_base/wiki/ARRAYS-%E2%80%90-managing-lots-of-jobs-simply-and-efficiently)
+    * [GPU usage](https://github.com/TGAC/knowledge_base/wiki/GPU_usage)
     * dependencies
 * [Software installations](https://github.com/TGAC/knowledge_base/wiki/Software-installations)
     * [Software Setup - Using a Singularity Definition File](https://github.com/TGAC/knowledge_base/wiki/Software-Setup-‐-Using-a-Singularity-Definition-File)
@@ -26,7 +27,7 @@
     * [Running-Snakemake-with-SLURM-(using-profile)](https://github.com/TGAC/knowledge_base/wiki/Running-Snakemake-with-SLURM-(using-profile))
 * Transfers
     * Local (mounting HPC storage)
-    * Remote - <1gb (oood)
+    * Remote - <1gb (ood)
     * Remote - <50gb (nbi drop off)
     * Remote - No limit (globus)
     * [mv command](https://github.com/TGAC/knowledge_base/wiki/mv-command-%E2%80%90-ACL-issue)
