@@ -1,4 +1,4 @@
-At EI we have 4 NVIDIA A100 GPU nodes. Each has 4 GPU processors, 80Gb GPU RAM and 56 CPUs.
+At EI we have 4 NVIDIA A100 GPU nodes. Each has 4 GPU processors, 56 CPUs and 1024Gb of RAM.
 
 One way to make use of the GPUs is to use [ParaBricks](https://www.nvidia.com/en-gb/clara/genomics/), NVIDIA's genomics software suite for secondary analysis that provides GPU-accelerated versions of trusted, open-source tools. This includes tools like BWA and minimap2 for alignment and HaplotypeCaller from GATK. There are many examples in the Parabricks [documentation](https://docs.nvidia.com/clara/parabricks/latest/index.html).
 
