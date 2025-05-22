@@ -1,4 +1,4 @@
-At EI we have 4 NVIDIA A100 GPU nodes. Each has 4 GPU processors, 56 CPUs and 1024Gb of RAM.
+At EI we have 4 NVIDIA A100 GPU nodes. Each node has 4 GPU processors, 56 CPUs and 1024Gb of RAM. Each GPU has 80Gb of SSD RAM.
 
 One way to make use of the GPUs is to use [ParaBricks](https://www.nvidia.com/en-gb/clara/genomics/), NVIDIA's genomics software suite for secondary analysis that provides GPU-accelerated versions of trusted, open-source tools. This includes tools like BWA and minimap2 for alignment and HaplotypeCaller from GATK. There are many examples in the Parabricks [documentation](https://docs.nvidia.com/clara/parabricks/latest/index.html).
 
@@ -12,20 +12,21 @@ Parabricks v4.4.0-1 is installed on the HPC. An sbatch script similar to this ca
     #SBATCH -J pb_gatk                # name your job
     #SBATCH -N 1                      # number of nodes
     #SBATCH -n 1                      # number of tasks
-    #SBATCH -c 5                      # number of cores
+    #SBATCH -c 5                      # number of CPUs
     #SBATCH --mem 100G                # memory pool for all cores
     #SBATCH --time=0-02:00:00         # format is days-hours:minutes:seconds
     #SBATCH -o logs/%x.%j.%N.out      # log STDOUT (job name (-J), job id, node name))
     #SBATCH -e logs/%x.%j.%N.err      # log STDERR
-    #SBATCH --gres=gpu:a100:4         # specify how many GPUs you require
+    #SBATCH --gres=gpu:a100:1         # number of GPUs
     #SBATCH --localscratch=ssd:500    # use local SSD scratch space    
 
     TARGET=${SLURM_LOCAL_SCRATCH}
 
     source package 40b030a5-9757-4084-a0f8-379ed3146631
 
+    # HaplotypeCaller is optimised to run on 1 GPU, and defaults to 5 CPUs
     pbrun haplotypecaller \
-      --num-gpus 4 \
+      --num-gpus 1 \
       --tmp-dir $TARGET
       --ref reference.fa \
       --in-bam aligned_reads.bam \
