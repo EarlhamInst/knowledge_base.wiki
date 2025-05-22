@@ -4,27 +4,35 @@ One way to make use of the GPUs is to use [ParaBricks](https://www.nvidia.com/en
 
 Parabricks v4.4.0-1 is installed on the HPC. An sbatch script similar to this can be used to run it.
 
-`
-#!/bin/bash -e
-#SBATCH -p ei-gpu                 # specify the GPU partition
-#SBATCH -J pb_gatk                # name your job
-#SBATCH -N 1                      # number of nodes
-#SBATCH -n 1                      # number of tasks
-#SBATCH -c 5                      # number of cores
-#SBATCH --mem 100G                # memory pool for all cores
-#SBATCH --time=0-02:00:00         # format is days-hours:minutes:seconds
-#SBATCH -o logs/%x.%j.%N.out      # log STDOUT (job name (-J), job id, node name))
-#SBATCH -e logs/%x.%j.%N.err      # log STDERR
-#SBATCH --gres=gpu:a100:4         # specify how many GPUs you require
-#SBATCH --localscratch=ssd:500    # use local SSD scratch space    
 
-TARGET=${SLURM_LOCAL_SCRATCH}
+    #!/bin/bash -e
+    #SBATCH -p ei-gpu                 # specify the GPU partition
+    #SBATCH -J pb_gatk                # name your job
+    #SBATCH -N 1                      # number of nodes
+    #SBATCH -n 1                      # number of tasks
+    #SBATCH -c 5                      # number of cores
+    #SBATCH --mem 100G                # memory pool for all cores
+    #SBATCH --time=0-02:00:00         # format is days-hours:minutes:seconds
+    #SBATCH -o logs/%x.%j.%N.out      # log STDOUT (job name (-J), job id, node name))
+    #SBATCH -e logs/%x.%j.%N.err      # log STDERR
+    #SBATCH --gres=gpu:a100:4         # specify how many GPUs you require
+    #SBATCH --localscratch=ssd:500    # use local SSD scratch space    
 
-source package 40b030a5-9757-4084-a0f8-379ed3146631
+    TARGET=${SLURM_LOCAL_SCRATCH}
 
-pbrun haplotypecaller \
-  --num-gpus 4 \
-  --tmp-dir $TARGET
-  --ref reference.fa \
-  --in-bam aligned_reads.bam \
-  --out-variants variants.vcf`
+    source package 40b030a5-9757-4084-a0f8-379ed3146631
+
+    pbrun haplotypecaller \
+      --num-gpus 4 \
+      --tmp-dir $TARGET
+      --ref reference.fa \
+      --in-bam aligned_reads.bam \
+      --out-variants variants.vcf
+
+Submit the script in the usual way, eg.
+
+    sbatch <script.sh>
+
+You can check what is running on the ei-gpu partition using;
+
+    squeue -p ei-gpu
