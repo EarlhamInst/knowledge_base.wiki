@@ -1,6 +1,8 @@
 At EI we have 4 NVIDIA A100 GPU nodes. Each has 4 GPU processors, 80Gb GPU RAM and 56 CPUs.
 
-One way to make use of the GPUs is to use [ParaBricks](https://www.nvidia.com/en-gb/clara/genomics/), NVIDIA's genomics software suite for secondary analysis that provides GPU-accelerated versions of trusted, open-source tools. This includes tools like BWA and minimap2 for alignment and HaplotypeCaller from GATK. This example will use GATK's HaplotypeCaller, used to call SNPs and indels from a BAM file.
+One way to make use of the GPUs is to use [ParaBricks](https://www.nvidia.com/en-gb/clara/genomics/), NVIDIA's genomics software suite for secondary analysis that provides GPU-accelerated versions of trusted, open-source tools. This includes tools like BWA and minimap2 for alignment and HaplotypeCaller from GATK. There are many examples in the Parabricks [documentation](https://docs.nvidia.com/clara/parabricks/latest/index.html).
+
+This example will use GATK's HaplotypeCaller, used to call SNPs and indels from a BAM file.
 
 Parabricks v4.4.0-1 is installed on the HPC. An sbatch script similar to this can be used to run it.
 
