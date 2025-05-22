@@ -27,7 +27,7 @@ Parabricks v4.4.0-1 is installed on the HPC. An sbatch script similar to this ca
     # HaplotypeCaller is optimised to run on 1 GPU, and defaults to 5 CPUs
     pbrun haplotypecaller \
       --num-gpus 1 \
-      --tmp-dir $TARGET
+      --tmp-dir $TARGET \
       --ref reference.fa \
       --in-bam aligned_reads.bam \
       --out-variants variants.vcf
@@ -39,3 +39,7 @@ Submit the script in the usual way, eg.
 You can check what is running on the ei-gpu partition using;
 
     squeue -p ei-gpu
+
+And check the resource usage of a GPU node (eg. t1024n1) using;
+
+    scontrol show node t1024n1
