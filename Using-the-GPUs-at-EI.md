@@ -18,25 +18,23 @@ Parabricks v4.4.0-1 is installed on the HPC. An sbatch script similar to this ca
     #SBATCH -o logs/%x.%j.%N.out      # log STDOUT (job name (-J), job id, node name))
     #SBATCH -e logs/%x.%j.%N.err      # log STDERR
     #SBATCH --gres=gpu:a100:1         # number of GPUs
-    #SBATCH --localscratch=ssd:500    # use local SSD scratch space    
-
-    TARGET=${SLURM_LOCAL_SCRATCH}
-
+    
     source package 40b030a5-9757-4084-a0f8-379ed3146631
 
     # HaplotypeCaller is optimised to run on 1 GPU, and defaults to 5 CPUs
     pbrun haplotypecaller \
       --num-gpus 1 \
-      --tmp-dir $TARGET \
       --ref reference.fa \
       --in-bam aligned_reads.bam \
       --out-variants variants.vcf
+
+Note: HaplotypeCaller uses a tmp directory which by default is created in the current working directory. No speed increase was observed if the local SSD was specified for this. Other pipelines may benefit from using the SSD for temp files if they are particularly i/o heavy. 
 
 Submit the script in the usual way, eg.
 
     sbatch <script.sh>
 
-You can check what is running on the ei-gpu partition using;
+You can check jobs running on the ei-gpu partition using;
 
     squeue -p ei-gpu
 
