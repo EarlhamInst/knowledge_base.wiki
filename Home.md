@@ -9,7 +9,7 @@ There are two sidebars to the right:
 
 Some of these are not pages on the wiki, but links to external sources (eg research computing's documentation, or the carpentries) where those resources are applicable for EI users.
 
-If there is a topic that you find you need instruction on which is not covered in this knowledge base, please either contact your [group Data Champion](https://intranet.nbi.ac.uk/apps/committee/?id=233) or [Martin Ayling](http://hpc-support.earlham.ac.uk/).
+If there is a topic that you find you need instruction on which is not covered in this knowledge base, please either contact your [group Data Champion](https://intranet.nbi.ac.uk/apps/committee/?id=233) or Martin Ayling (either by [email](mailto:escicomp@nbip-research-computing.atlassian.net) or using the [EI ticketing portal](http://hpc-support.earlham.ac.uk/)).
 
 
 
