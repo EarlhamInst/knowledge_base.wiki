@@ -11,6 +11,7 @@
 * ML
 * HPC Best practice
     * [Job Arrays - RC documentation](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/5177538/Job+Arrays)
+    * [Methods to Improve I/O Performance - RC documentation](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/5178374/Methods+to+Improve+I+O+Performance)
     * [Customising your bash profile for ease and efficiency](https://github.com/TGAC/knowledge_base/wiki/Customising-your-bash-profile-for-ease-and-efficiency)
     * [Using the ei-gpu partition on the Earlham Institute computing cluster](https://github.com/TGAC/knowledge_base/wiki/Using-the-ei%E2%80%90gpu-partition-on-the-Earlham-Institute-computing-cluster)
 * Tools
