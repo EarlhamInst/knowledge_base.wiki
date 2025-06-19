@@ -1,3 +1,4 @@
 1. [Software Setup - Using a Singularity Definition File](https://github.com/TGAC/knowledge_base/wiki/Software-Setup-‐-Using-a-Singularity-Definition-File)
-2. [RC: A Comprehensive Guide to Installing Software on the HPC](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/345276419/A+Comprehensive+Guide+to+Installing+Software+on+the+HPC)
-3. [conda/mamba/bio-conda](https://github.com/TGAC/knowledge_base/wiki/Mamba)
+2. [Custom Conda Environment on HPC Without Using Containers (Worked Example)](https://github.com/TGAC/knowledge_base/wiki/Custom-Conda-Environment-on-HPC-Without-Using-Containers-(Worked-Example))
+3. [RC: A Comprehensive Guide to Installing Software on the HPC](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/345276419/A+Comprehensive+Guide+to+Installing+Software+on+the+HPC)
+4. [conda/mamba/bio-conda](https://github.com/TGAC/knowledge_base/wiki/Mamba)
