@@ -23,6 +23,7 @@
     * dependencies
 * [Software installations](https://github.com/TGAC/knowledge_base/wiki/Software-installations)
     * [Software Setup - Using a Singularity Definition File](https://github.com/TGAC/knowledge_base/wiki/Software-Setup-‐-Using-a-Singularity-Definition-File)
+    * [Custom Conda Environment on HPC Without Using Containers (Worked Example)](https://github.com/TGAC/knowledge_base/wiki/Custom-Conda-Environment-on-HPC-Without-Using-Containers-(Worked-Example))
     * [RC: A Comprehensive Guide to Installing Software on the HPC](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/345276419/A+Comprehensive+Guide+to+Installing+Software+on+the+HPC)
     * [conda/mamba/bio-conda](https://github.com/TGAC/knowledge_base/wiki/Mamba)
 * [Workflow management system](https://github.com/TGAC/knowledge_base/wiki/Workflow-management-system)
