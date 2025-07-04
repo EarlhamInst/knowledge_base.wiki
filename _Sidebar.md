@@ -8,14 +8,12 @@
     7. [Data management](https://github.com/TGAC/knowledge_base/wiki/7.-Data-management)
     8. [Mounting HPC Storage](https://github.com/TGAC/knowledge_base/wiki/8.-Mounting-HPC-Storage)
     9. [Computing support at EI](https://intranet.nbi.ac.uk/cms/7316)
-* ML
 * HPC Best practice
     * [Job Arrays - RC documentation](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/5177538/Job+Arrays)
     * [Methods to Improve I/O Performance - RC documentation](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/5178374/Methods+to+Improve+I+O+Performance)
     * [Customising your bash profile for ease and efficiency](https://github.com/TGAC/knowledge_base/wiki/Customising-your-bash-profile-for-ease-and-efficiency)
     * [Using the ei-gpu partition on the Earlham Institute computing cluster](https://github.com/TGAC/knowledge_base/wiki/Using-the-ei%E2%80%90gpu-partition-on-the-Earlham-Institute-computing-cluster)
-* Tools
-    * [Loading software - lmod](https://lmod.readthedocs.io/en/latest/010_user.html)
+* Git and GitHub
     * [Introduction to Git (Software Carpentry)](https://swcarpentry.github.io/git-novice/)
 * Worked examples
     * [Job Arrays](https://github.com/TGAC/knowledge_base/wiki/ARRAYS-%E2%80%90-managing-lots-of-jobs-simply-and-efficiently)
@@ -26,6 +24,7 @@
     * [Custom Conda Environment on HPC Without Using Containers (Worked Example)](https://github.com/TGAC/knowledge_base/wiki/Custom-Conda-Environment-on-HPC-Without-Using-Containers-(Worked-Example))
     * [RC: A Comprehensive Guide to Installing Software on the HPC](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/345276419/A+Comprehensive+Guide+to+Installing+Software+on+the+HPC)
     * [conda/mamba/bio-conda](https://github.com/TGAC/knowledge_base/wiki/Mamba)
+    * [Loading software - lmod](https://lmod.readthedocs.io/en/latest/010_user.html)
 * [Workflow management system](https://github.com/TGAC/knowledge_base/wiki/Workflow-management-system)
     * [Running-Snakemake-with-SLURM-(using-profile)](https://github.com/TGAC/knowledge_base/wiki/Running-Snakemake-with-SLURM-(using-profile))
 * Transfers
