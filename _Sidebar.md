@@ -15,6 +15,7 @@
     * [Using the ei-gpu partition on the Earlham Institute computing cluster](https://github.com/TGAC/knowledge_base/wiki/Using-the-ei%E2%80%90gpu-partition-on-the-Earlham-Institute-computing-cluster)
 * Git and GitHub
     * [Introduction to Git (Software Carpentry)](https://swcarpentry.github.io/git-novice/)
+    * [GitHub repository for your code](https://github.com/TGAC/knowledge_base/wiki/GitHub-repository-for-your-code)
 * Worked examples
     * [Job Arrays](https://github.com/TGAC/knowledge_base/wiki/ARRAYS-%E2%80%90-managing-lots-of-jobs-simply-and-efficiently)
     * [Using Parabricks on the GPUs](https://github.com/TGAC/knowledge_base/wiki/Using-the-GPUs-at-EI)
