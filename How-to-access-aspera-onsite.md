@@ -22,12 +22,10 @@ sudo mount.cifs //ei-hpc-data.nbi.ac.uk/projects-scratch/ ~/hpc_scratch/ -o doma
 
 4. Locally install asperaconnect (3.9.6 has been confirmed to work, more recent versions have failed), including any ssh keys required by the host
 ```
-#On the HPC, the zip file is here
-ls /ei/software/testing/asperaconnect/3.9.6/
+#The installation file is in /srv/ on the machine
+cp /srv/ibm-aspera-cli-3.9.6.1467.159c5b1-linux-64-release.sh ~/
 
-#This HPC area is only accessible on the HPC; you'll need to copy the zip to a project area, and from there to this machine
 #Then extract and install the asperaconnect
-tar -xvf ibm-aspera-connect_4.2.14.855-HEAD_linux_x86_64.tar.gz 
 ./ibm-aspera-connect_4.2.14.855-HEAD_linux_x86_64.sh
 
 #Add any required ssh keys to ~/.ssh/
