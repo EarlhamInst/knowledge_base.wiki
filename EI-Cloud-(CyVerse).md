@@ -29,3 +29,9 @@ RAM per host: ~503 GB
 # Access
 
 Until self-service access is enabled by Research Computing, VMs must be requested [via template](https://git.nbi.ac.uk/ei-cloud/public/-/blob/main/docs/vm-request-template.md) (accessible using your NBI login).
+
+# Contact
+
+**Email:** At top of [the VM request template](https://git.nbi.ac.uk/ei-cloud/public/-/blob/main/docs/vm-request-template.md)
+
+Tom Paine [@aioue](https://github.com/aioue)
