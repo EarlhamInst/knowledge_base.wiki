@@ -13,7 +13,7 @@ This platform is free to use and provides VMs for short and long term use. These
 - Cores per host: 64
 - RAM per host: ~503 GB
 
-### Intel Xeon E5-2630 v4 @ 2.20GHz x9 
+### Intel Xeon E5-2630 v4 @ 2.20GHz x10
 
 - Cores per host: 20
 - RAM per host: ~503 GB
