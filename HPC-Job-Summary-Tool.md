@@ -20,7 +20,7 @@ A Python script to analyse and visualise SLURM job performance metrics on HPC cl
 # add core bioinformatics software to PATH, if not already done
 export PATH=/ei/software/cb/bin:$PATH
 
-source eiutils-0.1.0
+source eiutils-latest
 get_hpc_job_summary --help
 ```
 
@@ -74,10 +74,10 @@ options:
   -h, --help            show this help message and exit
   -i INPUT, --input INPUT
                         Provide a file with a list of SLURM job IDs (one job ID per line).
-                        The script can also extract job IDs if you provide log files with job IDs is in one (or combination) of the following formats:
+                        The script can also extract job IDs if you provide log files with job IDs in one (or a combination) of the following formats:
                         	'Submitted batch job 12345678' (Normal cluster executions),
                         	'Submitted DRMAA job 12345678' (DRMAA executions)
-                        	'Submitted job 1 with external jobid 'Submitted batch job 12345678''(Snakemake exections)
+                        	'Submitted job 1 with external jobid 'Submitted batch job 12345678''(Snakemake executions)
                         	': job id: 12345678' (Cromwell executions)
                         	'> jobId: 12345678;' (Nextflow executions)
                          (default: None)
@@ -193,13 +193,13 @@ The script automatically extracts job IDs from the following formats (when provi
 $ cp /ei/software/cb/eiutils/tests/data/slurm_example.15145984.log .
 
 # source eiutils environment
-$ source eiutils-0.1.0
+$ source eiutils-latest
 
 # Execute the command
 $ get_hpc_job_summary -i slurm_example.15145984.log -l 15145984 -p > hpc_job_summary.15145984.tsv
 18-Nov-25 23:16:46 - 10719 - root - WARNING - Skipping job ID '1' as it is less than 3 digits or all characters are 0. Use --override to include it.
 18-Nov-25 23:16:47 - 10719 - root - INFO - Plotting job statistics ...
-18-Nov-25 23:17:11 - 10719 - root - INFO - Interactive HTML plot saved as '/ei/cb/development/kaithakg/eiutils/dev/HPC_job_summary_20251118_231646.html'
+18-Nov-25 23:17:11 - 10719 - root - INFO - Interactive HTML plot saved as '/path/to/eiutils/0.1.0/HPC_job_summary_20251118_231646.html'
 
 # Review hpc_job_summary.15145984.tsv for tabular data
 # Open HPC_job_summary_*.html in browser for interactive exploration
