@@ -14,7 +14,7 @@
     * [Customising your bash profile for ease and efficiency](https://github.com/TGAC/knowledge_base/wiki/Customising-your-bash-profile-for-ease-and-efficiency)
     * [Customise bash profile: Logging Your Command History Automatically](https://github.com/TGAC/knowledge_base/wiki/Customise-bash-profile:-Logging-Your-Command-History-Automatically)
     * [Using the ei-gpu partition on the Earlham Institute computing cluster](https://github.com/TGAC/knowledge_base/wiki/Using-the-ei%E2%80%90gpu-partition-on-the-Earlham-Institute-computing-cluster)
-    * [Using the GPUs at EI] (https://github.com/EarlhamInst/knowledge_base/wiki/Using-the-GPUs-at-EI)
+    * [Using the GPUs at EI](https://github.com/EarlhamInst/knowledge_base/wiki/Using-the-GPUs-at-EI)
     * [HPC Job Summary Tool](https://github.com/TGAC/knowledge_base/wiki/HPC-Job-Summary-Tool)
 * EI Cloud (CyVerse)
     * [Summary](https://github.com/TGAC/knowledge_base/wiki/EI-Cloud-(CyVerse))
