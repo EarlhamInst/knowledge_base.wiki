@@ -21,6 +21,7 @@ nextflow in it:
 
 ```
 micromamba create --name nextflow nextflow
+# For micromamba substitute your choice of conda flavour
 ```
 
 # Running nf-core pipelines
