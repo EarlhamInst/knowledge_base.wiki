@@ -1,3 +1,28 @@
+# Introduction
+[Nextflow](https://www.nextflow.io/) is a workflow manager, which can 
+coordinate running a series of processes in a pipeline, either locally
+or on HPCs or distributed computing systems.
+
+[nf-core](https://nf-co.re/) is a community organisation which aims to
+create and maintain best practice bioinformatics pipelines for common 
+tasks, implemented in Nextflow.
+
+General training on Nextflow is available from both the 
+[Nextflow](https://training.nextflow.io/2.1/) and nf-core sites.
+
+This document will cover installing Nextflow and running an nf-core
+pipeline, as well as configuring and running non nf-core Nextflow 
+pipelines on the NBI HPC.
+
+# Installation
+The simplest way to install Nextflow is currently through conda.
+On the software node, to create an environment and install
+nextflow in it:
+
+```
+micromamba create --name nextflow nextflow
+```
+
 # Running nf-core pipelines
 
 ## Problem
@@ -48,8 +73,8 @@ The equivalent command in >v3 is `nf-core pipelines download`.*
 
 ### Download plugins
 Many nf-core pipeline use some nextflow plugins, which will need to be
-download.
-To do this, simply start the pipeline on the software node with no arguments,
+downloaded.
+To do this, start the pipeline on the software node with no arguments,
 and allow it to proceed until it fails due to input parameters being missing.
 
 ```
@@ -58,7 +83,7 @@ nextflow run nf-core/mag
 
 ### Download pipeline and containers
 Next, we can download the pipeline scripts for offline use, using a tool
-provided by nf-core/tools, which also fetches modules etc and makes some
+provided by nf-core/tools, which also fetches modules and makes some
 changes to the configurations.
 This batch script will attempt to download the nf-core/mag pipeline 
 for offline use.
@@ -99,18 +124,29 @@ nf-core download mag \
 --parallel-downloads 4
 ```
 
+This should download all the required containers for the pipeline.
+However when trying to run a pipeline, you may run into errors
+caused by a container which was missed.
+Instruction on manually downloading these containers are covered
+in the "Troubleshooting" section.
+ 
 ### Download other required data
 
-Some nf-core pipelines will try to remotely fetch other data. Many
-pipelines will try to obtain reference sequences from iGenomes.
+Some nf-core pipelines will try to remotely fetch other data. 
 
 Our example pipeline `mag`, and many others, will attempt to fetch
 information from iGenomes.
 If it is unable to contact this service, the pipeline will fail.
 
-To avoid this
+To avoid this, we can define a local iGenomes store which 
+the pipeline will refer to.
+Create a directory to be you iGenomes base:
 
-*... finish instructions here ...*
+```
+mkdir /hpc-home/kam24goz/grp_dirs/fh_anthony/scratch/igenomes_base
+```
+
+We will provide this location to the pipeline as a parameter later on.
 
 ### Configure for EI partitions
 
@@ -200,6 +236,9 @@ shared one.
 # which can take a lot of time before failing when offline
 export NXF_OFFLINE="true"
 
+# Nextflow needs to know where we store the singularity containers.
+export NXF_SINGULARITY_CACHEDIR="/hpc-home/kam24goz/grp_dirs/fh_anthony/scratch/nfcore_singularity"
+
 nextflow run /hpc-home/kam24goz/grp_dirs/fh_anthony/scratch/nfcore_mag \
 -with-report \
 --input sample.csv \
@@ -211,7 +250,65 @@ nextflow run /hpc-home/kam24goz/grp_dirs/fh_anthony/scratch/nfcore_mag \
 --semibin_environment human_gut \
 --run_checkm2 \
 --checkm2_db /ei/projects/8/88e80936-2a5d-4f4a-afab-6f74b374c765/data/cloudpool/DB/checkm2/CheckM2_database/uniref100.KO.1.dmnd \
+--igenomes_base igenomes \
 --run_busco false
+
+# igenomes_base points to an empty directory currently, the pipeline will
+# refuse to launch otherwise :)
+```
+
+### Troubleshooting
+
+#### Container is missing and could not be pulled
+
+Sometimes `nf-core download` will miss a downloading a container which
+is required for the pipeline, resulting in errors from being unable
+to fetch it from a registry.
+
+<details>
+<summary>
+An example error caused by a missing container
+</summary>
+
+```Pulling Singularity image https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/52/527b18847a97451091dba07a886b24f17f742a861f9f6c9a6bfb79d4f1f3bf9d/data [cac
+he /hpc-home/kam24goz/grp_dirs/fh_anthony/scratch/nfcore_singularity/community-cr-prod.seqera.io-docker-registry-v2-blobs-sha256-52-527b18847a97451091dba07a886b24f17f742a8
+61f9f6c9a6bfb79d4f1f3bf9d-data.img]
+-[nf-core/mag] Pipeline completed with errors-
+WARN: Killing running tasks (2)
+ERROR ~ Error executing process > 'NFCORE_MAG:MAG:SHORTREAD_PREPROCESSING:FASTP (2)'
+
+Caused by:
+  Failed to pull singularity image
+    command: singularity pull  --name community-cr-prod.seqera.io-docker-registry-v2-blobs-sha256-52-527b18847a97451091dba07a886b24f17f742a861f9f6c9a6bfb79d4f1f3bf9d-data.
+img.pulling.1770904313396 https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/52/527b18847a97451091dba07a886b24f17f742a861f9f6c9a6bfb79d4f1f3bf9d/data > /d
+ev/null
+    status : 255
+    hint   : Try and increase singularity.pullTimeout in the config (current is "20m")
+    message:
+      WARNING: Cache disabled - cache location /hpc-home/kam24goz/.singularity is not writable.
+      FATAL:   Error making http request: Head "https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/52/527b18847a97451091dba07a886b24f17f742a861f9f6c9a6bfb
+79d4f1f3bf9d/data": dial tcp 104.21.13.25:443: i/o timeout
+
+
+
+ -- Check '.nextflow.log' file for details
+ERROR ~ Pipeline failed. Please refer to troubleshooting docs: https://nf-co.re/docs/usage/troubleshooting
+
+ -- Check '.nextflow.log' file for details
+WARN: Failed to render execution report -- see the log file for details
+WARN: Failed to render execution timeline -- see the log file for details
+```
+</details>
+
+Although it is frustrating to do, we can manually download this to the singularity cache.
+In the error we can see the command nextflow was trying to run, and can take this
+and run it on the software node:
+
+```
+cd $NXF_SINGULARITY_CACHEDIR
+singularity pull  --name community-cr-prod.seqera.io-docker-registry-v2-blobs-sha256-52-527b18847a97451091dba07a886b24f17f742a861f9f6c9a6bfb79d4f1f3bf9d-data.img.pulling.1770904313396 https://community-cr-prod.seqera.io/docker/registry/v2/blobs/sha256/52/527b18847a97451091dba07a886b24f17f742a861f9f6c9a6bfb79d4f1f3bf9d/data > /dev/null
+# The name needs amending to remove ".pulling.***"
+mv community-cr-prod.seqera.io-docker-registry-v2-blobs-sha256-52-527b18847a97451091dba07a886b24f17f742a861f9f6c9a6bfb79d4f1f3bf9d-data.img.pulling.1770904313396 community-cr-prod.seqera.io-docker-registry-v2-blobs-sha256-52-527b18847a97451091dba07a886b24f17f742a861f9f6c9a6bfb79d4f1f3bf9d-data.img
 ```
 
 ## Non nf-core Pipelines
