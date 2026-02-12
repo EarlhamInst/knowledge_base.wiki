@@ -33,6 +33,7 @@
     * [Loading software - lmod](https://lmod.readthedocs.io/en/latest/010_user.html)
 * [Workflow management system](https://github.com/TGAC/knowledge_base/wiki/Workflow-management-system)
     * [Running-Snakemake-with-SLURM-(using-profile)](https://github.com/TGAC/knowledge_base/wiki/Running-Snakemake-with-SLURM-(using-profile))
+    * [Running Nextflow and nf-core pipelines](https://github.com/EarlhamInst/knowledge_base/wiki/Running-nextflow-(nf%E2%80%90core-and-other)-pipelines)
 * Transfers
     * Local (mounting HPC storage)
     * Remote - <1gb (ood)
