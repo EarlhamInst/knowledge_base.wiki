@@ -338,12 +338,134 @@ mv community-cr-prod.seqera.io-docker-registry-v2-blobs-sha256-52-527b18847a9745
 ## Non nf-core Pipelines
 The steps needed to run non nf-core pipelines offline will vary, as they
 way the function can vary quite significantly.
-In general, you will need to consider
-* Execution environments
-* Databases
-* **Pipeline files** - Perhaps the simplest step. To make a pipeline which
-is on GitHub available to run offline in nextflow, you can simply run
-`nextflow pull apduncan/cvanmf` on the `software` node.
+
+However, a standard step is that you will need to configure Nextflow to
+submit jobs to the slurm scheduler.
+
+### Configuring for slurm
+
+#### Basics
+
+We can define how nextflow should try to run each job by creating a custom
+configuration file, which can inform nextflow about resource limits, and which
+partitions to submit different processes to.
+
+This is partially documented by
+[nf-core here](https://nf-co.re/docs/usage/getting_started/configuration#custom-configuration-files),
+with additional documentation on the format of configs available in the
+nextflow documentation.
+
+Below is a configuration which to decide between partitions based on job length,
+and some specific settings for jobs labelled as using GPU.
+
+<details>
+<summary>Default nextflow.config for EI HPC partitions</summary>
+
+```
+// Adapted from the Uni. Tubingen config
+params {
+    // This defines some nf-core specific parameters
+    // The maximum memory and cpus allowed when retrying failed jobs
+    max_memory                 = 1.TB
+    max_cpus                   = 64
+}
+
+// Perform work directory cleanup after a successful run
+cleanup = true
+
+process {
+    resourceLimits = [
+        memory: 4.TB,
+        cpus: 256
+    ]
+    executor       = 'slurm'
+    // This determines queue size based on time
+    queue          = { task.time <= 12.h ? 'ei-short' : task.time <= 7.d ? 'ei-medium' : 'ei-long' }
+    maxRetries     = 2
+
+    // Settings for processes labelled as using GPU
+    withLabel: 'process_gpu' {
+        queue           ='ei-gpu'
+        clusterOptions  = '--gres=gpu:1'
+    }
+}
+
+executor {
+    // Maximum number of jobs to allow to be in the queue at once
+    queueSize = 150
+}
+
+singularity {
+    enabled    = true
+}
+
+profiles {
+    // Profile to deactivate automatic cleanup of work directory after a successful run. Overwrites cleanup option.
+    debug {
+        cleanup = false
+    }
+}
+```
+</details>
+
+Save this to `nextflow.config` in the directory you plan to run your
+analysis in, and edit as you like, but these should be sensible defaults.
+You can reuse this configuration between pipelines.
+
+#### Customising
+
+When you run the pipeline, you may want to direct certain processes to a different
+partition, or change memory limits of specific processes, or other customisations.
+Here we give one simple examples to show an outline of how to do this, but
+you can also refer to the nextflow 
+[configuration documentation](https://www.nextflow.io/docs/latest/config.html)
+for more details.
+
+Imagine we are running a pipeline, and find that one process "ALIGN_READS" is 
+constantly killed due to exceeding it's memory allowance.
+
+To change the settings for one process, we can use the `withName` syntax in
+the `nextflow.config`
+
+<details>
+<summary>nextflow.config named process update snippet</summary>
+
+```[...]``` indicates lines have been removed for brevity.
+Any settings relating to processes go within the `process {` context.
+`withName` will apply the given setting to any processes launched
+with the specified name.
+You can use wildcards in this name to match multiple processes.
+
+Here, we allow the "ALIGN_READS" process 32GB of memory and 16 CPUs.
+For more details on what you can specify here, check the nextflow
+[process directives](https://www.nextflow.io/docs/latest/reference/process.html#directives).
+```
+process {
+    [...]
+
+    withName: 'ALIGN_READS' {
+        memory = '32GB'
+        cpus = 16
+    }
+
+    [...]
+}
+```
+</details>
+
+### Pulling for offline use
+
+Perhaps the simplest step!
+To make a pipeline which is on GitHub available to run offline in nextflow, you can simply run
+
+```nextflow pull apduncan/cvanmf```
+
+on the `software` node.
 You can then run `nextflow run apduncan/cvanmf` on compute nodes as usual.
 
-*... expand ...*
+### Download containers and databases
+
+How you will need to do this will vary a bit between pipelines.
+Check the pipeline documentation to see if they provide and instructions.
+
+* ... this section to be expanded ... *
