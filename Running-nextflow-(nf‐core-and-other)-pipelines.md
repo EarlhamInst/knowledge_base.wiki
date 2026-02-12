@@ -38,6 +38,29 @@ This guide shows how to overcome some of these obstacles, using the
 We will attempt to assemble and bin two samples of paired-end short read
 data. 
 
+<details>
+<summary>
+Batch script to download example data
+</summary>
+
+```
+#!/bin/bash
+#SBATCH -p nbi-download
+#SBATCH -c 1
+#SBATCH --mem 4000
+#SBATCH -J data_download
+#SBATCH -e data_download.err
+#SBATCH -o data_download.out
+
+# Download nf-core/mag pipeline
+wget -nc ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR154/026/ERR15463326/ERR15463326_2.fastq.gz
+wget -nc ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR154/024/ERR15467224/ERR15467224_1.fastq.gz
+wget -nc ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR154/026/ERR15463326/ERR15463326_1.fastq.gz
+wget -nc ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR154/024/ERR15467224/ERR15467224_2.fastq.gz
+```
+
+</details>
+
 ## Databases
 Many pipelines require specific, often very large databases.
 While the nextflow processes will often attempt to automatically download them.
