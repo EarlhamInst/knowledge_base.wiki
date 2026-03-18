@@ -40,5 +40,5 @@
     * Remote - <50gb (nbi drop off)
     * Remote - No limit (globus)
     * [mv command](https://github.com/TGAC/knowledge_base/wiki/mv-command-%E2%80%90-ACL-issue)
-    * [nbi-download](https://github.com/EarlhamInst/knowledge_base/wiki/The-nbi%E2%80%90download-partition)
+    * [The nbi-download partition - retrieving external datasets](https://github.com/EarlhamInst/knowledge_base/wiki/The-nbi%E2%80%90download-partition)
 
