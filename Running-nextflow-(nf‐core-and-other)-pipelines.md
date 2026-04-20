@@ -467,5 +467,3 @@ You can then run `nextflow run apduncan/cvanmf` on compute nodes as usual.
 
 How you will need to do this will vary a bit between pipelines.
 Check the pipeline documentation to see if they provide and instructions.
-
-* ... this section to be expanded ... *
