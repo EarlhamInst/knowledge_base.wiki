@@ -129,6 +129,7 @@ images).
 cores.
 
 ```
+#!/bin/bash -e
 #SBATCH -p nbi-download
 #SBATCH -c 4
 #SBATCH --mem 4000
