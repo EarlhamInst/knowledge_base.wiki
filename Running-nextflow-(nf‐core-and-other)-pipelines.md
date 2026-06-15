@@ -85,7 +85,7 @@ offers a utility that will download a pipeline for offline use, including
 downloading any required container images.
 
 ### Install nf-core/tools
-Follow [these instructions](https://nf-co.re/docs/nf-core-tools/installation)
+Follow [these instructions](https://nf-co.re/docs/nf-core-tools/cli/installation)
 to install nf-core/tools using conda/mamba/micromamba.
 
 While this sort of falls under the umbrella of software installation, given
