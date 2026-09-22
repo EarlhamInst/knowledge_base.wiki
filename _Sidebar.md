@@ -35,10 +35,8 @@
     * [Running-Snakemake-with-SLURM-(using-profile)](https://github.com/TGAC/knowledge_base/wiki/Running-Snakemake-with-SLURM-(using-profile))
     * [Running Nextflow and nf-core pipelines](https://github.com/EarlhamInst/knowledge_base/wiki/Running-nextflow-(nf%E2%80%90core-and-other)-pipelines)
 * Transfers
-    * Local (mounting HPC storage)
-    * Remote - <1gb (ood)
-    * Remote - <50gb (nbi drop off)
-    * Remote - No limit (globus)
+    * [NBI Drop Off < 50GB (RC documentation)](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/5177737/DropOff)
+    * [Globus - large scale transfers (RC documentation)](https://nbip-research-computing.atlassian.net/wiki/spaces/CIS/pages/906166292/Globus+Data+Transfer+and+Sharing)
     * [mv command](https://github.com/TGAC/knowledge_base/wiki/mv-command-%E2%80%90-ACL-issue)
     * [The nbi-download partition](https://github.com/EarlhamInst/knowledge_base/wiki/The-nbi%E2%80%90download-partition) (retrieving external datasets)
 
